@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>BATUAI — Play, Laugh, Build</title>
+  <meta name="description" content="BATUAI — A Meme Coin with Real Execution. More than just a meme. BATUAI comes with clear tokenomics and a casual game you can play." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-left">
+    <div class="brand">BATUAI</div>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#playgame">Game</a>
+      <a href="#features">Features</a>
+      <a href="#tokenomics-visual">Tokenomics</a>
+      <a href="#roadmap-modern">Roadmap</a>
+      <a href="#community" class="community">Community</a>
+    </nav>
+  </div>
+  <div class="nav-right">
+    <a href="#launch" class="btn-launch">Launch App</a>
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>BATUAI — A Meme Coin with Real Execution</h1>
+    <p>More than just a meme. BATUAI comes with clear tokenomics and a casual game you can play.</p>
+    <div class="actions">
+      <a class="btn primary" href="#tokenomics-visual">See Tokenomics</a>
+      <a class="btn ghost" href="#playgame">Play the Game</a>
+    </div>
+  </div>
+</section>  
+  <!-- ABOUT -->
+   <!-- WHY BATUAI -->
+<section class="why-batuai">
+  <h2 class="section-title">Why BATUAI</h2>
+  <div class="features-grid">
+    <div class="feature-card">
+      <img src="strong-identity.png" alt="Strong Identity">
+      <h3>Strong Identity</h3>
+      <p>Clear branding, smooth visuals, natural animations.</p>
+    </div>
+    <div class="feature-card">
+      <img src="active-community.png" alt="Active Community">
+      <h3>Active Community</h3>
+      <p>Telegram & Twitter buzzing, fun yet serious vibes.</p>
+    </div>
+    <div class="feature-card">
+      <img src="real-utility.png" alt="Real Utility">
+      <h3>Real Utility</h3>
+      <p>Game rewards, staking, feature voting.</p>
+    </div>
+    <div class="feature-card">
+      <img src="transparency.png" alt="Transparency">
+      <h3>Transparency</h3>
+      <p>Open roadmap, honest updates, clear communication.</p>
+    </div>
+    <div class="feature-card">
+      <img src="innovation.png" alt="Innovation">
+      <h3>Innovation</h3>
+      <p>Blending meme culture with gameplay and tokenomics.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GAMEPLAY -->
+<section id="playgame" class="section">
+  <h2>Play Flappy BATUAI</h2>
+  <p>Beyond the token, BATUAI also offers a casual game you can try instantly.</p>
+
+  <div class="game-preview">
+    <div class="square-box">
+      <img src="screenshot-game.png" alt="Flappy BATUAI Preview" class="game-image">
+      <div class="overlay">
+        <a class="play-btn" href="https://flappyai-wine.vercel.app/" target="_blank">Play Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="main-features" class="section">
+  <h2>Main Features</h2>
+  <div class="scroll-wrapper">
+    <div class="scroll-track">
+      <div class="feature-card">
+        <img src="responsive-blue.png" alt="Responsive">
+        <h3>Responsive</h3>
+        <p>Runs smoothly on all devices.</p>
+      </div>
+      <div class="feature-card">
+        <img src="lightweight-blue.png" alt="Lightweight">
+        <h3>Lightweight</h3>
+        <p>Fast loading, efficient assets.</p>
+      </div>
+      <div class="feature-card">
+        <img src="animated-blue.png" alt="Animated">
+        <h3>Animated</h3>
+        <p>Subtle micro-interactions that feel alive.</p>
+      </div>
+      <div class="feature-card">
+        <img src="branding-blue.png" alt="Consistent Branding">
+        <h3>Consistent Branding</h3>
+        <p>Colors, typography, and tone are well maintained.</p>
+      </div>
+
+      <!-- Duplikat untuk looping -->
+      <div class="feature-card">
+        <img src="responsive-blue.png" alt="Responsive">
+        <h3>Responsive</h3>
+        <p>Runs smoothly on all devices.</p>
+      </div>
+      <div class="feature-card">
+        <img src="lightweight-blue.png" alt="Lightweight">
+        <h3>Lightweight</h3>
+        <p>Fast loading, efficient assets.</p>
+      </div>
+      <div class="feature-card">
+        <img src="animated-blue.png" alt="Animated">
+        <h3>Animated</h3>
+        <p>Subtle micro-interactions that feel alive.</p>
+      </div>
+      <div class="feature-card">
+        <img src="branding-blue.png" alt="Consistent Branding">
+        <h3>Consistent Branding</h3>
+        <p>Colors, typography, and tone are well maintained.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="tokenomics">
+  <h2>Tokenomics</h2>
+  <p>Clear and fair distribution to support community, liquidity, team, and future growth.</p>
+
+  <!-- Canvas untuk Chart -->
+  <div class="tokenomics-chart">
+    <canvas id="tokenomicsChart"></canvas>
+  </div>
+
+  <!-- Labels -->
+  <div class="chart-labels">
+    <div class="chart-label">🟢 Community 40%</div>
+    <div class="chart-label">🔵 Liquidity 30%</div>
+    <div class="chart-label">🟠 Team 20%</div>
+    <div class="chart-label">🔴 Reserve 10%</div>
+  </div>
+</section>
+<section id="roadmap" class="section roadmap-map">
+  <h2>Roadmap</h2>
+  <div class="roadmap-path">
+    <div class="roadmap-node fade-up">
+      <div class="node-dot"></div>
+      <div class="node-card">
+        <h3>Phase 1</h3>
+        <p>Website launch, community building, initial airdrop.</p>
+      </div>
+    </div>
+    <div class="roadmap-connector"></div>
+    <div class="roadmap-node fade-up">
+      <div class="node-dot"></div>
+      <div class="node-card">
+        <h3>Phase 2</h3>
+        <p>DEX listing, game demo, meme campaign.</p>
+      </div>
+    </div>
+    <div class="roadmap-connector"></div>
+    <div class="roadmap-node fade-up">
+      <div class="node-dot"></div>
+      <div class="node-card">
+        <h3>Phase 3</h3>
+        <p>Online leaderboard, hard mode, NFT integration.</p>
+      </div>
+    </div>
+    <div class="roadmap-connector"></div>
+    <div class="roadmap-node fade-up">
+      <div class="node-dot"></div>
+      <div class="node-card">
+        <h3>Phase 4</h3>
+        <p>CEX listing, partnerships, community events.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="partnership" class="partnership-section">
+  <h2>Our Partnership</h2>
+  <div class="scroll-wrapper">
+    <div class="scroll-track">
+      <!-- Track A -->
+      <div class="partner-card">Coming Soon</div>
+      <div class="partner-card">Coming Soon</div>
+      <div class="partner-card">Coming Soon</div>
+      <div class="partner-card">Coming Soon</div>
+      <div class="partner-card">Coming Soon</div>
+      <!-- Track B -->
+      <div class="partner-card">Coming Soon</div>
+      <div class="partner-card">Coming Soon</div>
+      <div class="partner-card">Coming Soon</div>
+      <div class="partner-card">Coming Soon</div>
+    </div>
+  </div>
+</section>
+  <script>
+    // Fade-in on scroll
+    const els = document.querySelectorAll('.section, .card, .hero-content, .timeline-item');
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.1 });
+    els.forEach(el => io.observe(el));
+
+    // Tokenomics interactive
+    const ctx = document.getElementById('tokenomicsChart').getContext('2d');
+    const data = {
+      labels: ['Community (40%)', 'Liquidity (30%)', 'Team (20%)', 'Reserve (10%)'],
+      datasets: [{
+        data: [40, 30, 20, 10],
+        backgroundColor: ['#4ef0b5', '#7aa8ff', '#ffb347', '#ff6b6b'],
+        borderColor: '#0b0f14',
+        borderWidth: 2,
+        hoverOffset: 12
+      }]
+    };
+    const infoTexts = {
+      'Community (40%)': 'Allocated for community: airdrops, rewards, and events.',
+      'Liquidity (30%)': 'Allocated to liquidity pool for stable token price.',
+      'Team (20%)': 'Reserved for development, salaries, and incentives.',
+      'Reserve (10%)': 'Emergency and future reserve allocation.'
+    };
+    new Chart(ctx, {
+      type: 'pie',
+      data: data,
+      options: {
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { color: '#e7edf6' }
+          }
+        },
+        onClick: (evt, elements) => {
+          if (elements.length > 0) {
+            const index = elements[0].index;
+            const label = data.labels[index];
+            const infoBox = document.getElementById('tokenomicsInfo');
+            infoBox.innerHTML = `<div class="chart-detail"><strong>${label}</strong><p>${infoTexts[label]}</p></div>`;
+          }
+        }
+      }
+    });
+  </script>
+  <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>BATUAI — Play, Laugh, Build</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>BATUAI — Play, Laugh, Build</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-visual"></div>
+    <div class="hero-content">
+      <h1>BATUAI — A Meme Coin with Real Execution</h1>
+      <p>More than just a meme. BATUAI comes with clear tokenomics and a casual game you can play.</p>
+    </div>
+  </section>
+
+  <!-- JS langsung di HTML -->
+  <script>
+    // Respect user preference: reduce motion
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Fade-in
+    if (!prefersReducedMotion) {
+      const revealEls = document.querySelectorAll('.section, .card, .hero-content, .timeline-item, .fade-up');
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach((el) => io.observe(el));
+    }
+
+    // Ripple tombol
+    document.querySelectorAll('.btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        if (prefersReducedMotion) return;
+        btn.classList.add('clicked');
+        const rect = btn.getBoundingClientRect();
+        const ripple = document.createElement('span');
+        ripple.className = 'ripple';
+        ripple.style.left = `${e.clientX - rect.left}px`;
+        ripple.style.top = `${e.clientY - rect.top}px`;
+        btn.appendChild(ripple);
+        setTimeout(() => { btn.classList.remove('clicked'); ripple.remove(); }, 400);
+      });
+    });
+
+    // Nav blur
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      if (!nav) return;
+      const y = Math.min(100, window.scrollY || 0);
+      nav.style.backdropFilter = `saturate(${140 + y * 0.3}%) blur(${10 + y * 0.02}px)`;
+    });
+
+    // Ripple background
+    document.body.addEventListener('click', (e) => {
+      if (e.target.closest('.btn, .nav')) return;
+      const ripple = document.createElement('span');
+      ripple.className = 'bg-ripple';
+      ripple.style.left = `${e.clientX}px`;
+      ripple.style.top = `${e.clientY}px`;
+      document.body.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 1000);
+    });
+
+    // Shooting stars
+    const starsContainer = document.createElement('div');
+    starsContainer.className = 'stars-container';
+    document.body.appendChild(starsContainer);
+
+    function createStar() {
+      if (prefersReducedMotion) return;
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.left = Math.random() * window.innerWidth + 'px';
+      star.style.animationDuration = (1.5 + Math.random()) + 's';
+      starsContainer.appendChild(star);
+      setTimeout(() => star.remove(), 3000);
+    }
+    setInterval(createStar, 800);
+  </script>
+
+</body>
+</html>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
